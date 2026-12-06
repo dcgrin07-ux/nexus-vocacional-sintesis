@@ -2,4 +2,4 @@
 
 .pdf-source{border:1px solid #294568;background:#0a1830;border-radius:12px;padding:12px 14px;margin:12px 0}.pdf-source summary{cursor:pointer;color:#cfe8ff}.pdf-extract{white-space:pre-wrap;overflow-wrap:anywhere;max-height:520px;overflow:auto;background:#071329;border:1px solid #294568;padding:14px;border-radius:10px;font:12px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;color:#c4d6ef}.source-item .button{white-space:nowrap}
 
-
+.radar-card svg{display:block;width:100%;max-width:560px;height:auto;margin:4px auto 0;overflow:visible}.radar-grid{fill:none;stroke:#315274;stroke-width:1}.radar-axis{stroke:#294568;stroke-width:1}.radar-value{fill:#39ddff33;stroke:#39ddff;stroke-width:2.5}.radar-dot{fill:#ffd257;stroke:#071329;stroke-width:1.5}.radar-label{fill:#dceaff;font:11px Inter,ui-sans-serif,system-ui,sans-serif}
