@@ -8,9 +8,9 @@ Aplicación web instalable para uso profesional. Importa informes PDF descargado
 - Importar una carpeta con informes PDF/JSON o seleccionar varios archivos. En el primer PDF, se descarga el lector PDF.js desde jsDelivr; los documentos se procesan en el dispositivo y no se transmiten. Los PDF escaneados sin texto seleccionable se conservan en el archivo fuente, aunque no sea posible extraer su contenido.
 - Revisar persona, edad y orientador/a; si la carpeta contiene más de una persona, indicar cuál se integrará.
 - Generar y editar la devolución en el área de informe.
-- **Guardar** almacena una copia en el historial local de este dispositivo y descarga un JSON `nexus-vocacional-sintesis` que incluye informe, metadatos y los informes fuente íntegros. Los PDF originales se adjuntan en Base64 en este JSON para que una app futura pueda recuperarlos.
-- **Imprimir / PDF** abre el diálogo de impresión del navegador.
-- **Enviar** abre la hoja de compartir del dispositivo, adjuntando el JSON integrado cuando el navegador lo permite; si no, abre un borrador de correo con el texto.
+- **Guardar informe PDF** guarda una copia en el historial local y abre la impresión optimizada, conservando los gráficos. En Android, elegir “Guardar como PDF”.
+- **Exportar integración JSON** descarga el informe editable, metadatos y fuentes completas. Los PDF originales se adjuntan en Base64 para recuperarlos desde una app futura.
+- **WhatsApp** abre la hoja nativa para elegir WhatsApp o, si no está disponible, WhatsApp Web con un mensaje listo para revisar y enviar.
 
 ## Interpretación
 
